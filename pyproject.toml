@@ -1,0 +1,16 @@
+[project]
+name = "activite-4-agentic-ai-mcp"
+version = "0.1.0"
+description = "Activité Pratique Agentic AI & MCP — LangChain, LangGraph, MCP, n8n"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-openai>=1.0.0",
+    "langchain-mcp-adapters>=0.2.0",
+    "langgraph>=1.0.0",
+    "langgraph-cli[inmem]>=0.4.0",
+    "mcp[cli]>=1.20.0",
+    "streamlit>=1.40.0",
+    "python-dotenv>=1.0.0",
+]
